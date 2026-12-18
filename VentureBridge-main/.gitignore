@@ -1,0 +1,32 @@
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs (backend/logs holds dev password-reset links)
+backend/logs/
+*.log
+
+# Local agent workspace: portable Postgres, installers, logs, run scripts
+.agents/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
